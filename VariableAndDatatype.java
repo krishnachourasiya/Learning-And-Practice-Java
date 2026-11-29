@@ -10,32 +10,32 @@ public class VariableAndDatatype {
     *   Variable names cannot start with a digit.
 */
 /*
-Data types specify the type of data a variable can store.
+    Data types specify the type of data a variable can store.
 
-Java data types are divided into two categories:
-1. Primitive Data Types
-2. Non-Primitive Data Types
+    Java data types are divided into two categories:
+    1. Primitive Data Types
+    2. Non-Primitive Data Types
 
-Primitive data types store simple values.
+    Primitive data types store simple values.
 
-Java has 8 primitive data types.
+    Java has 8 primitive data types.
 
-*   byte stores small integer values.
-*   short stores short integer values.
-*   int stores integer values.
-*   long stores large integer values.
+    *   byte stores small integer values.
+    *   short stores short integer values.
+    *   int stores integer values.
+    *   long stores large integer values.
 
-*   float stores decimal values with single precision.
-*   double stores decimal values with double precision.
+    *   float stores decimal values with single precision.
+    *   double stores decimal values with double precision.
 
-*   char stores a single character.
-*   boolean stores true or false values.
+    *   char stores a single character.
+    *   boolean stores true or false values.
 
-Non-primitive data types include String, Arrays, Classes, and Interfaces.
-        >   String is used to store a sequence of characters.
-        >   An array is used to store multiple values of the same data type under a single variable name, making data organization, access, and processing much faster and cleaner.
-*   Primitive data types have predefined sizes.
-*   Data types help in memory management and type safety.
+    Non-primitive data types include String, Arrays, Classes, and Interfaces.
+            >   String is used to store a sequence of characters.
+            >   An array is used to store multiple values of the same data type under a single variable name, making data organization, access, and processing much faster and cleaner.
+    *   Primitive data types have predefined sizes.
+    *   Data types help in memory management and type safety.
 */
         byte b = 127;
         System.out.println("byte data type result = "+ b);
